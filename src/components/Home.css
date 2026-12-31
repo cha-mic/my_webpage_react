@@ -1,32 +1,24 @@
-.home {
-    /* width: 70%; */
-    font-family: Arial, "メイリオ", "Meiryo UI";
-    padding: 5px;
-    margin: 0 auto;
-    background-color: white;
-}
-
-.home-disp {
-    font-family: Arial, "メイリオ", "Meiryo UI";
-    width: 70%;
-    margin: auto;
-    background-color: white;
-    color: black;
-}
-
-/* Intro */
 .introduction {
-    display: flex;
+  display: flex;
 }
 
 .intro-logo {
-    padding: 10pt;
-}
-
-img.intro-logo{
-    height: 30vh;
+  height: 30vh;
+  padding: 10pt;
 }
 
 .intro-item {
-    padding: 10pt;
+  padding: 10pt;
+}
+
+/* スマホ対応用 */
+@media screen and (max-width: 768px) {
+  .introduction {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .intro-item {
+    padding: 10px 0;
+  }
 }

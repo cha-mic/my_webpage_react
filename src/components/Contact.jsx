@@ -1,19 +1,15 @@
-import './Contact.css'
-import { LinkButton } from './Linkbutton';
+import './Contact.css';
+import LinkButton from './LinkButton';
+import Page from './Page';
 
-export const Contact = () => {
-    return(
-        <div className='contact'>
-            <div className='contact-disp'>
-                <ul>
-                    <li>Email : moi.moi.michihisa2(at)gmail.com</li>
-                    <li>X（旧Twitter）: (at)O_micim_O <LinkButton Link = {"https://x.com/O_micim_O"} /> </li>
-                    <li>GitHub : cha-mic <LinkButton Link = {"https://github.com/cha-mic"} /> </li>
-                </ul>
-            </div>        
-        </div>
-
-    )
-};
-
-export default Contact;
+export default function Contact() {
+  return (
+    <Page>
+      <ul className="contact-list">
+        <li>Email : moi.moi.michihisa2(at)gmail.com</li>
+        <li>X（旧Twitter）: (at)O_micim_O <LinkButton href="https://x.com/O_micim_O" /></li>
+        <li>GitHub : cha-mic <LinkButton href="https://github.com/cha-mic" /></li>
+      </ul>
+    </Page>
+  );
+}

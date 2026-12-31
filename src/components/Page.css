@@ -1,0 +1,19 @@
+.page {
+  padding: 5px;
+  background-color: white;
+  color: black;
+  font-family: var(--font-content);
+}
+
+.page-content {
+  width: 70%;
+  margin: auto;
+}
+
+/* スマホ対応用 */
+@media screen and (max-width: 768px) {
+  .page-content {
+    width: 95%;
+    padding: 10px;
+  }
+}

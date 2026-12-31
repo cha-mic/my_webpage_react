@@ -1,25 +1,20 @@
-.contact {
-    font-family: Arial, "メイリオ", "Meiryo UI";
-    /* font-size: 32pt; */
-    padding: 5px;
-    margin: 0 auto;
-    background-color: white;
+.contact-list {
+  list-style: none;
 }
 
-
-.contact-disp {
-    width: 70%;
-    margin: auto;
-    background-color: white;
-    color: black;
+.contact-list li {
+  height: 30px;
+  margin: 7px;
 }
 
-.contact-disp ul {
-    list-style: none;
-}
+/* スマホ対応用 */
+@media screen and (max-width: 768px) {
+  .contact-list {
+    padding: 0;
+  }
 
-.contact-disp li {
-    height: 30px;
-    margin: 7px;
-    vertical-align: middle;
+  .contact-list li {
+    height: auto;
+    overflow-wrap: anywhere;
+  }
 }

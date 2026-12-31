@@ -1,0 +1,62 @@
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: var(--color-dark);
+  background-image: url(../figs/background.jpg);
+  color: white;
+  font-family: Arial;
+}
+
+.logo {
+  width: 20%;
+  text-align: center;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.header-logo {
+  width: 10vh;
+  height: 10vh;
+}
+
+@keyframes header-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .header-logo {
+    animation: header-logo-spin infinite 20s linear;
+  }
+}
+
+/* スマホ対応用 */
+@media screen and (max-width: 768px) {
+  .header {
+    flex-direction: column; /* ロゴとタイトルを縦並びに */
+    padding: 15px;
+  }
+
+  .logo {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .logo h1 {
+    font-size: 24px;
+  }
+
+  .header-logo {
+    width: 30px;
+    height: auto;
+  }
+}

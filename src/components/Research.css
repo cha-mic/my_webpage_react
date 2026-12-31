@@ -1,86 +1,19 @@
-.research {
-    font-family: Arial, "メイリオ", "Meiryo UI";
-    padding: 5px;
-    margin: 0 auto;
-    background-color: white;
-}
-
-.research-disp {
-    width: 70%;
-    margin: auto;
-    background-color: white;
-    color: black;
-}
-
-.publications {
-    font-family: Arial, "メイリオ", "Meiryo UI";
-}
-
 .publications ol {
-    /* width: 100%; */
-    /* display: flex; */
-    /* padding: 10px; */
-    background-color: #fcfca2;
+  background-color: var(--color-highlight);
 }
 
 .publications li {
-    margin: auto;
-    padding: 5px;
-}
-
-.doi-button {
-    display: inline-block;
-    font-size: 0.8rem;
-    font-family: Arial;
-    /* font-weight: bold; */
-    /* width: 3em; */
-    letter-spacing: 0.1em;
-    padding: 0.1rem 0.4rem;
-    border-radius: 0.5rem;
-    text-align: center;
-    vertical-align: middle;
-    background-color: #00bbff;
-}
-
-.doi-button a {
-    text-decoration: none;
-    color: white;
-    transition: .3s;
-}
-
-.doi-button:hover {
-    background-color: #fcfca2;
-}
-
-.doi-button a:hover{
-    color: #00bbff;
+  padding: 5px;
 }
 
 /* スマホ対応用 */
 @media screen and (max-width: 768px) {
-    .research-disp {
-        width: 95%;
-        padding: 10px;
-    }
+  .publications ol {
+    padding: 10px;
+  }
 
-    .publications ol {
-        padding: 10px;
-    }
-
-    .publications li {
-        padding: 10px;
-        font-size: 0.95rem;
-    }
-
-    .doi-button {
-        display: block;
-        width: fit-content;
-        margin: 5px auto;
-        font-size: 0.85rem;
-        padding: 0.2rem 0.6rem;
-    }
-
-    .doi-button a {
-        word-break: break-word;
-    }
+  .publications li {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
 }

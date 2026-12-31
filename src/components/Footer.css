@@ -2,7 +2,7 @@
     text-align: center;
     width: 100%;
     position: fixed;
-    background-color: #333;
+    background-color: var(--color-dark);
     color: white;
     bottom: 0;
 }

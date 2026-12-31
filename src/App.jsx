@@ -1,43 +1,28 @@
-// import logo from './logo.svg';
-import { BrowserRouter, Link} from "react-router-dom";
-import { Router } from "./components/Router";
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 
-import logo from './figs/haguruma_gear4_yellow.png';
 import './App.css';
-import Header from './Header';
+import Contact from './components/Contact';
 import Footer from './components/Footer';
+import Header from './components/Header';
+import Home from './components/Home';
+import Nav from './components/Nav';
+import Portfolio from './components/Portfolio';
+import Research from './components/Research';
 
-function Switch_contents(){
+export default function App() {
   return (
-    <div className="switch-contents">
-
-      <BrowserRouter>
-      <div className="switch-contents-disp">
-        <div className="nav">
-          <ul>
-            <li><Link to="/my_webpage_react/">Home</Link></li>
-            <li><Link to="/my_webpage_react/Research">Research</Link></li>
-            <li><Link to="/my_webpage_react/Portfolio">Portfolio</Link></li>
-            <li><Link to="/my_webpage_react/Contact">Contact</Link></li>
-          </ul>
-        </div>
-      </div>
-      <Router />
-      </BrowserRouter>
-
-    </div>
-  );
-}
-
-// export default App;
-export default function MyApp(){
-  return(
-    <div>
-      <Header/>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <Header />
       <div className="main-disp">
-        <Switch_contents/>
+        <Nav />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/Research" element={<Research />} />
+          <Route path="/Portfolio" element={<Portfolio />} />
+          <Route path="/Contact" element={<Contact />} />
+        </Routes>
       </div>
-      <Footer/>
-    </div>
+      <Footer />
+    </BrowserRouter>
   );
 }
